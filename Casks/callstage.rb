@@ -1,6 +1,6 @@
 cask "callstage" do
-  version "1.40"
-  sha256 "63092e2cc84b7fefef69a1723fb0b63ee7434adfa7fa13342eb09fed79fee632"
+  version "1.41"
+  sha256 "c564cb9ff645172614ef914b3f340512a37a2349505b006893007101fc7124e2"
 
   url "https://updates.callstage.app/releases/Callstage-#{version}.dmg"
   name "Callstage"
